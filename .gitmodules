@@ -1,0 +1,3 @@
+[submodule "webui/extensions/sd-webui-controlnet"]
+	path = webui/extensions/sd-webui-controlnet
+	url = https://github.com/superdev11271/sd-webui-controlnet.git
